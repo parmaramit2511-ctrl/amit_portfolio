@@ -28,7 +28,7 @@ instant scoring, leaderboards, and performance tracking.
 
 ## Live Portfolio
 
-Add your GitHub Pages URL here.
+
 
 ## Connect
 
