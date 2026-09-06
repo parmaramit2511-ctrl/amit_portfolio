@@ -3,10 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amitkumar D. Parmar | Portfolio</title>
+
+  <meta name="description"
+        content="Amit Parmar - MCA Student and Aspiring Software & Full Stack Developer">
+
+  <title>Amit Parmar | Portfolio</title>
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+<!-- ================= NAVBAR ================= -->
 
 <nav>
   <h2 class="logo">Amit.</h2>
@@ -17,146 +25,379 @@
     <li><a href="#education">Education</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#projects">Projects</a></li>
-    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#certificates">Achievements</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 
   <div class="nav-right">
-    <button id="themeToggle">🌙</button>
-    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
   </div>
 </nav>
 
-<!-- HERO -->
+
+<!-- ================= HOME ================= -->
+
 <section id="home" class="hero">
+
   <div class="hero-container">
+
     <div class="hero-img">
-      <img src="profile.jpg" alt="Amit Profile">
+      <img src="profile.jpg" alt="Amit Parmar">
     </div>
 
     <div class="hero-text">
-      <h1>Amitkumar D. Parmar</h1>
-      <h3>MCA Student | BCA Graduate | Software Developer</h3>
+
+      <p class="intro">Hello, I'm</p>
+
+      <h1>Amit Parmar</h1>
+
+      <h3>MCA Student | Aspiring Software & Full Stack Developer</h3>
+
       <p>
-        Specializing in software development, web technologies and database
-        management with a strong focus on clean, scalable and user-friendly solutions.
+        MCA student with a strong foundation in programming, web technologies,
+        databases, and problem-solving. I enjoy building practical web
+        applications and continuously improving my development skills.
       </p>
 
       <div class="btn-group">
-        <a href="Amit_Resume.pdf" class="btn" download>Download Resume</a>
-        <a href="#contact" class="btn outline">Message Me</a>
-        <a href="https://www.linkedin.com/in/your-linkedin-username"
-           target="_blank" class="btn outline">LinkedIn</a>
+
+        <a href="Amit_Resume.pdf"
+           class="btn"
+           download>
+          Download Resume
+        </a>
+
+        <a href="#projects"
+           class="btn outline">
+          View Projects
+        </a>
+
       </div>
+
     </div>
+
   </div>
+
 </section>
 
-<!-- ABOUT -->
+
+<!-- ================= ABOUT ================= -->
+
 <section id="about" class="section-card">
+
   <h2>About Me</h2>
+
   <p>
-    I am a motivated IT professional currently pursuing my Master of Computer
-    Applications (MCA) at Anand Institute of Management and Information Science, Anand,
-    after successfully completing my Bachelor of Computer Applications (BCA).
+    I am currently pursuing a Master of Computer Applications (MCA) at
+    Anand Institute of Management and Information Science, Anand, after
+    completing my Bachelor of Computer Applications (BCA).
   </p>
+
   <p>
-    I enjoy working with modern web technologies and software development practices.
-    My focus is on building efficient, responsive applications while continuously
-    upgrading my technical skills to meet industry standards.
+    I have hands-on experience with programming, web technologies,
+    databases, and software development through academic and project work.
+    I am interested in software development and full-stack development
+    opportunities.
   </p>
+
 </section>
 
-<!-- EDUCATION -->
+
+<!-- ================= EDUCATION ================= -->
+
 <section id="education" class="section-card">
+
   <h2>Education</h2>
 
   <div class="grid-2">
-    <div class="box">
-      <h3>Master of Computer Applications (MCA)</h3>
-      <p>Anand Institute of Management and Information Science, Anand</p>
-      <p><b>Status:</b> Pursuing</p>
-      <p><b>Skills:</b> AI, Python, PHP, Java, Advanced C, HTML, CSS, JavaScript</p>
-    </div>
 
     <div class="box">
-      <h3>Bachelor of Computer Applications (BCA)</h3>
-      <p><b>Status:</b> Completed</p>
-      <p><b>Skills:</b> Computer Fundamentals, DBMS, Web Development,  
-      C++, Java, .NET (C#, VB.NET, ASP.NET)</p>
+
+      <h3>Master of Computer Applications</h3>
+
+      <p>
+        Anand Institute of Management and Information Science, Anand
+      </p>
+
+      <p>
+        <b>2025 – Present</b>
+      </p>
+
+      <p>
+        Computer Science
+      </p>
+
     </div>
+
+
+    <div class="box">
+
+      <h3>Bachelor of Computer Applications</h3>
+
+      <p>
+        Anand Institute of Management and Information Science, Anand
+      </p>
+
+      <p>
+        <b>2022 – 2025</b>
+      </p>
+
+      <p>
+        Information Science
+      </p>
+
+    </div>
+
   </div>
+
 </section>
 
-<!-- SKILLS -->
+
+<!-- ================= SKILLS ================= -->
+
 <section id="skills" class="section-card">
+
   <h2>Technical Skills</h2>
 
-  <div class="skill"><p>HTML</p><div class="bar"><span style="width:90%"></span></div></div>
-  <div class="skill"><p>CSS</p><div class="bar"><span style="width:85%"></span></div></div>
-  <div class="skill"><p>JavaScript</p><div class="bar"><span style="width:75%"></span></div></div>
-  <div class="skill"><p>Python / Java / PHP</p><div class="bar"><span style="width:70%"></span></div></div>
+  <div class="skills-grid">
+
+    <div class="box">
+
+      <h3>Programming Languages</h3>
+
+      <p>
+        Python, Java, JavaScript, C, C++, C#, VB.NET
+      </p>
+
+    </div>
+
+
+    <div class="box">
+
+      <h3>Web Technologies</h3>
+
+      <p>
+        HTML, CSS, React.js, Node.js, Express.js, ASP.NET
+      </p>
+
+    </div>
+
+
+    <div class="box">
+
+      <h3>Databases</h3>
+
+      <p>
+        MySQL, MongoDB, Oracle
+      </p>
+
+    </div>
+
+
+    <div class="box">
+
+      <h3>Tools & Technologies</h3>
+
+      <p>
+        Git, GitHub, Visual Studio Code, Visual Studio, Docker
+      </p>
+
+    </div>
+
+  </div>
+
 </section>
 
-<!-- PROJECTS -->
+
+<!-- ================= PROJECTS ================= -->
+
 <section id="projects" class="section-card">
+
   <h2>Projects</h2>
 
   <div class="grid-2">
-    <div class="box">
-      <h3>Student Management System</h3>
+
+
+    <!-- PROJECT 1 -->
+
+    <div class="box project-card">
+
+      <h3>CrowdSourced Civic Issues and Resolution System</h3>
+
       <p>
-        A CRUD based web application designed to manage student records efficiently.
+        Developed a civic issue reporting platform with complaint
+        submission, location tracking, real-time updates, and email
+        notifications.
       </p>
-      <p><b>Tech:</b> HTML, CSS, JavaScript, PHP, MySQL</p>
-      <a href="#" class="btn small">View Project</a>
+
+      <p>
+        <b>Tech:</b>
+        Python, Flask, JavaScript, Leaflet, SQL
+      </p>
+
+      <a href="#"
+         class="btn small">
+        GitHub Repository
+      </a>
+
     </div>
 
-    <div class="box">
-      <h3>Portfolio Website</h3>
+
+    <!-- PROJECT 2 -->
+
+    <div class="box project-card">
+
+      <h3>Quiz Web Application</h3>
+
       <p>
-        Personal responsive portfolio showcasing skills, education and projects.
+        Developed a subject-wise quiz platform with timer-based
+        assessments, instant scoring, leaderboards, and performance
+        tracking.
       </p>
-      <p><b>Tech:</b> HTML, CSS, JavaScript</p>
-      <a href="#" class="btn small">View Project</a>
+
+      <p>
+        <b>Tech:</b>
+        HTML, CSS, JavaScript, Node.js, Express.js, MongoDB
+      </p>
+
+      <a href="#"
+         class="btn small">
+        GitHub Repository
+      </a>
+
     </div>
+
   </div>
+
 </section>
 
-<!-- CERTIFICATES -->
+
+<!-- ================= CERTIFICATES ================= -->
+
 <section id="certificates" class="section-card">
-  <h2>Certificates & Learnings</h2>
-  <ul class="cert-list">
-    <li>Web Development Certification</li>
-    <li>Python Programming Certification</li>
-    <li>Database Management Systems</li>
-    <li>Continuous self-learning through online platforms</li>
-  </ul>
+
+  <h2>Certifications & Achievements</h2>
+
+  <div class="certificate-list">
+
+    <div class="box">
+
+      <h3>ORIANA-2026</h3>
+
+      <p>
+        Secured 2nd position in Secret Syntax Quest.
+      </p>
+
+      <p>
+        Anand Institute of Management & Information Science
+      </p>
+
+    </div>
+
+
+    <div class="box">
+
+      <h3>Internal Smart India Hackathon (SIH) 2025</h3>
+
+      <p>
+        Participated and demonstrated the CrowdSourced Civic Issues
+        and Resolution System.
+      </p>
+
+    </div>
+
+
+    <div class="box">
+
+      <h3>Code Manthan 2.0 & Pharmathon 3.0</h3>
+
+      <p>
+        Participated in the Hackathon – 2025 competition and
+        contributed to developing innovative solutions.
+      </p>
+
+    </div>
+
+
+    <div class="box">
+
+      <h3>API Integration in PHP</h3>
+
+      <p>
+        One-day workshop conducted by Anand Commerce College.
+      </p>
+
+    </div>
+
+
+    <div class="box">
+
+      <h3>Core PHP</h3>
+
+      <p>
+        One-day workshop conducted by Anand Commerce College.
+      </p>
+
+    </div>
+
+  </div>
+
 </section>
 
-<!-- CONTACT -->
+
+<!-- ================= CONTACT ================= -->
+
 <section id="contact" class="section-card">
+
   <h2>Get In Touch</h2>
+
   <p>
-    I am open to internship and entry-level software developer opportunities.
-    Let’s connect and build something meaningful.
+    I am open to internship and entry-level software development
+    opportunities. Feel free to connect with me.
   </p>
 
   <div class="btn-group">
-    <a href="mailto:yourmail@gmail.com" class="btn">Send Message</a>
-    <a href="https://www.linkedin.com/in/parmar-amit-791171280?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-       target="_blank" class="btn outline">LinkedIn</a>
+
+    <!-- REPLACE YOUR_EMAIL_HERE -->
+    <a href="mailto:parmaramit2511@gmail.com"
+       class="btn">
+      Email
+    </a>
+
+
+    <a href="https://www.linkedin.com/in/parmar-amit-791171280/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn outline">
+      LinkedIn
+    </a>
+
+
     <a href="https://github.com/parmaramit2511-ctrl"
-       target="_blank" class="btn outline">Git-hub</a>
-    <a href="https://www.instagram.com/parmar_amit2511?utm_source=qr&igsh=Y2YwdzV3Z3drN2Nk"
-       target="_blank" class="btn outline">Instagram</a>
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn outline">
+      GitHub
+    </a>
+
   </div>
+
 </section>
 
+
+<!-- ================= FOOTER ================= -->
+
 <footer>
-  <p>© 2026 Amitkumar D. Parmar | Portfolio</p>
+
+  <p>
+    © 2026 Amit Parmar | Portfolio
+  </p>
+
 </footer>
 
+
 <script src="script.js"></script>
+
 </body>
 </html>
